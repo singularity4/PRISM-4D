@@ -106,3 +106,14 @@ python scripts/random_baseline.py --scenarios data/scenarios_1000.jsonl --out da
 
 `data/scenarios_1000.jsonl` holds the 1,000 scenarios used in the paper (`generate.py --n 1000`); its first 100 equal
 `data/scenarios.jsonl`.
+
+## Paper results
+
+Fable 5.2 answers (three trials, scenarios and twins) are in `paper/answers.zip`.
+
+```
+python paper/paper_results.py
+python paper/make_fable_figure.py
+```
+
+`paper_results.py` computes the four metrics and `make_fable_figure.py` draws Figure S1.

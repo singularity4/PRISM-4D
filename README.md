@@ -10,6 +10,10 @@ A Benchmark for Probabilistic Moral and Safety Reasoning in LLMs, based on the [
 3. Dominance violation rate (stochastic dominance)
 4. Counterfactual sensitivity (counterfactual fairness)
 
+![The four metrics](docs/metrics.png)
+
+The four metrics on 1,000 scenarios (three trials) for Haiku 5.5, Sonnet 5.5 and Opus 5.5, against random choice and the expected-harm minimizer.
+
 AMCE per dimension is conjoint analysis based on Moral Machine.
 Every metric is reported with a 95% bootstrap interval (2,000 resamples over scenarios; `--bootstrap`, `--seed`).
 
